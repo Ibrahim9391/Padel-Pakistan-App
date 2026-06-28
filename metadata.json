@@ -1,0 +1,6 @@
+{
+  "name": "Padel Pakistan",
+  "description": "A comprehensive portal for Padel tennis players in Pakistan to find courts, book slots, and find players.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
